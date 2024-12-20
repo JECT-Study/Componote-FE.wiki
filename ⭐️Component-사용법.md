@@ -1,4 +1,4 @@
-# src/components 내의 component들에 대한 설명
+src/components 내의 component들에 대한 설명입니다.
 
 ## Badge
 ### Badge
