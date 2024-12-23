@@ -36,6 +36,8 @@ export const BadgeLabelCheckIcon = styled(checkLine)<{
   }
 `;
 ```
+- `path { fill { } }` 옵션을 사용하면 svg의 색상을 변경할 수 있음
+- (추가) stroke 색상은 `path { stroke { } }`
 
 ## 4. 사용하기
 
